@@ -1,75 +1,40 @@
-<div align="center">
-
-<img src="previews/icon.png" width="112" alt="Shimmer Tab icon">
-
-# Shimmer Tab
-
-A new tab page for the [Helium](https://helium.computer) browser, built with Helium's own UI kit, [Prism](https://github.com/imputnet/helium-prism).
-
-[![Chrome Web Store](https://img.shields.io/chrome-web-store/v/acgnlhjcipkagocfggidelbghodlddmm?style=flat-square&label=Chrome%20Web%20Store&color=4285f4)](https://chromewebstore.google.com/detail/acgnlhjcipkagocfggidelbghodlddmm)
-[![Release](https://img.shields.io/github/v/release/dmitthedazed/shimmer-tab?style=flat-square&color=8ab4f8)](https://github.com/dmitthedazed/shimmer-tab/releases/latest)
-[![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-lightgrey?style=flat-square)](LICENSE)
-
-<a href="https://chromewebstore.google.com/detail/acgnlhjcipkagocfggidelbghodlddmm"><img src="previews/chrome-web-store-border.png" alt="Available in the Chrome Web Store" width="206"></a>
-
-or **[try it in the browser](https://dmitthedazed.github.io/shimmer-tab/)**
-
-<img src="previews/gifs/warp.gif" alt="Opening a tab on the starfield: dropping out of hyperspace">
-
+<div align='center'>
+    <img src='previews/icon.png' width='128' alt='prism tab icon'>
+    <h1>prism tab</h1>
+    <p>new tab page for the <a href='https://helium.computer'>helium</a> browser, built with helium's own ui kit, <a href='https://github.com/imputnet/helium-prism'>prism</a>.</p>
+    <img src='previews/gifs/warp.gif' alt='opening a tab on the starfield: dropping out of hyperspace'>
 </div>
 
-## Features
+## features
 
-- **Wallpapers.** Prism's animated shimmer, a starfield with cursor parallax, a live sky that follows your city's weather and time of day, or your own pictures and GIFs: change them each tab, hourly, daily or never, with a soft fade between them. Blur and dim the picture, or let the page take its colors from it.
-- **Search with bangs.** `!yt lofi`, `cats !w`, with autocomplete from Helium's own catalog. Start typing anywhere on the page.
-- **Shortcuts with sharp icons.** Vector logos for about 600 services, the site's own app icon for the rest, all optically the same size. Containers, one-colour tint, names on or off, drag to reorder.
-- **Widgets.** Most visited, recently closed, date and time, weather, and quick answers for math and unit conversions in the search bar.
-- **Greetings** for the time of day and a few holidays, from your local clock only.
-- **Focus mode** with just the logo and search.
-- **Layout** centered or along either edge.
-- **Browser colors** from Helium's theme, expanded into a full Material palette.
-- **Effects slider.** Speed, Balanced or Beauty. If a slow device struggles, Shimmer Tab switches to Speed on its own and tells you.
-- **Animation speed** from 0.5× to 2×: menus, the intro and the moving wallpapers follow it. Play intro shows the entrance again.
-- **Simple and Advanced settings.** The basics up front, the rest one tap away.
-- **Undo** for removed pictures, shortcuts and folders, and for a reset.
-- Light and dark settings in Prism style, with export and import.
-
-No account, no analytics, no server of its own. See the [privacy policy](PRIVACY.md).
+- **wallpapers.** prism's animated shimmer, a starfield with cursor parallax, a live sky that follows your city's weather and time of day, or your own pictures and gifs. blur and dim the picture, or let the page take its colors from it. whatever you prefer, obviously.
+- **widgets.** most visited, recently closed, date, time, weather, quick answers for math and unit conversions. all on the new tab page.
+- **!bangs.** `helium !gh`, `!cgpt make a billion dollars. no mistakes.`, with autocomplete from helium's own catalog. fast n cool, huh?
+- **customization.** layout, effects, browser colors, animation speed, n much more. you're in control.
+- **focus mode.** just the logo and search bar. kinda productive.
 
 <table>
   <tr>
-    <td width="50%"><b>Wallpapers that flow into each other</b><br><img src="previews/gifs/wallpapers.gif" alt="Switching between the starfield and the shimmer"></td>
-    <td width="50%"><b>A live sky for the weather</b><br><img src="previews/gifs/weather.gif" alt="The weather wallpaper going from clear to rain, snow, fog and night"></td>
+    <td width='50%'><b>wallpapers that flow into each other</b><br><img src='previews/gifs/wallpapers.gif' alt='switching between the starfield and the shimmer'></td>
+    <td width='50%'><b>live sky for the weather</b><br><img src='previews/gifs/weather.gif' alt='the weather wallpaper going from clear to rain, snow, fog and night'></td>
   </tr>
   <tr>
-    <td><b>Bangs with autocomplete</b><br><img src="previews/gifs/bangs.gif" alt="Typing !y, picking YouTube, then !g for GitHub"></td>
-    <td><b>Tiles, one color, names</b><br><img src="previews/gifs/icons.gif" alt="Icons on tiles, one color for all icons and names on or off"></td>
+    <td><b>!bangs with autocomplete</b><br><img src='previews/gifs/bangs.gif' alt='typing !y, picking youtube, then !g for github'></td>
+    <td><b>tiles, one color, names</b><br><img src='previews/gifs/icons.gif' alt='icons on tiles, one color for all icons and names on or off'></td>
   </tr>
   <tr>
-    <td><b>Left, center or right</b><br><img src="previews/gifs/layout.gif" alt="Moving the page to the left and right, then switching the logo text"></td>
-    <td><b>Focus mode</b><br><img src="previews/gifs/focus.gif" alt="Weather details, then focus mode leaves only the search"></td>
+    <td><b>left, center or right</b><br><img src='previews/gifs/layout.gif' alt='moving the page to the left and right, then switching the logo text'></td>
+    <td><b>focus mode</b><br><img src='previews/gifs/focus.gif' alt='weather details, then focus mode leaves only the search'></td>
   </tr>
   <tr>
-    <td><b>Your pictures, your colors</b><br><img src="previews/gifs/pictures.gif" alt="Switching between three pictures, then the page takes its colors from the picture"></td>
-    <td><b>Speed, Balanced or Beauty</b><br><img src="previews/gifs/effects.gif" alt="The Effects slider going from Speed to Beauty and back"></td>
+    <td><b>your pictures, your colors</b><br><img src='previews/gifs/pictures.gif' alt='switching between three pictures, then the page takes its colors from the picture'></td>
+    <td><b>speed, balanced or beauty</b><br><img src='previews/gifs/effects.gif' alt='the effects slider going from speed to beauty and back'></td>
   </tr>
 </table>
 
-<p align="center">
-  <img src="previews/settings.png" alt="Settings in light and dark, simple by default">
-</p>
+## install
 
-## Install
-
-Get it from the [Chrome Web Store](https://chromewebstore.google.com/detail/acgnlhjcipkagocfggidelbghodlddmm).
-
-Or without an extension: set <https://dmitthedazed.github.io/shimmer-tab/> as your home or new tab page. Settings stay in that browser. Browser colors, most visited and sites' own icons need the extension.
-
-> [!NOTE]
-> For **Browser colors**, also turn on **Allow access to file URLs** in the extension's details. Chromium doesn't give extensions the theme, so Shimmer Tab reads it from the policy files in `/etc/chromium/policies/`.
-
-<details>
-<summary>Build from source</summary>
+build from source:
 
 ```sh
 cd helium-newtab
@@ -77,53 +42,24 @@ pnpm install
 pnpm build
 ```
 
-Open `helium://extensions`, turn on **Developer mode**, click **Load unpacked** and pick `helium-newtab/dist`.
+open `helium://extensions`, turn on **developer mode**, click **load unpacked** and pick `helium-newtab/dist`.
 
-Other scripts:
+> [!NOTE]
+> for **browser colors**, also turn on **allow access to file urls** in the extension's details. chromium doesn't give extensions the theme, so prism tab reads it from the browser's policy files.
 
-| Command | |
-| --- | --- |
-| `pnpm icons:refresh` | Update the vector logo list from svgl |
-| `pnpm bangs:refresh` | Update the bundled bang catalog |
-| `pnpm pages` | Build the web version into `gh-pages` (`--push` to publish) |
-| `scripts/record-clips.sh` | Record the preview clips with a headless Helium (needs ffmpeg and a GPU) |
-| `scripts/clips-to-gifs.sh` | Turn the clips into the README GIFs |
-| `scripts/settings-shots.sh` | Retake the settings picture |
+## credits
 
-Publishing a GitHub release attaches the extension zip and refreshes the web version.
+- [shimmer-tab](https://github.com/dmitthedazed/shimmer-tab) - forked from
+- [helium-prism](https://github.com/imputnet/helium-prism) - ui kit
+- [helium-services](https://github.com/imputnet/helium-services) - bang catalog
+- [helium-new-tab](https://github.com/exsesx/helium-new-tab) - bang resolver
+- [helium-new-tab-by-errorzeros](https://github.com/errorzeros/helium-new-tab-by-errorzeros) - starfield
+- [svgl](https://github.com/pheralb/svgl) - icons n logos
+- [open-meteo](https://github.com/open-meteo/open-meteo) - weather
+- [atmosphere](https://github.com/takustaqu/atmosphere) - sky renderer
 
-</details>
+## licenses
 
-<details>
-<summary>How icons work</summary>
+this repository is licensed under gpl-3.0. see [`license.md`](LICENSE.md).
 
-Best first:
-
-1. Vector logos from [svgl](https://svgl.app) with light and dark variants.
-2. The site's own high-res icons: web app manifest, apple-touch-icon, SVG favicon or a sized `<link rel="icon">`.
-3. A colored letter.
-
-Each icon is measured on a canvas and scaled by area, so round, square and wide logos look the same size. Reading other sites' icons needs the optional access to all websites.
-
-</details>
-
-## Translations
-
-Every string is in [`helium-newtab/src/locales/en.json`](helium-newtab/src/locales/en.json), translated on [Crowdin](https://crowdin.com). The page follows the browser's language.
-
-## Credits
-
-- [Helium Prism](https://github.com/imputnet/helium-prism) (GPL-3.0) for the UI components
-- Starfield after [ErrorZeros' Helium New Tab](https://github.com/ErrorZeros/Helium-New-Tab-by-ErrorZeros)
-- Bang resolver from [exsesx/helium-new-tab](https://github.com/exsesx/helium-new-tab) (MIT)
-- Bang catalog by Kagi Search and imput (MIT)
-- Logos via [svgl](https://svgl.app), trademarks of their owners
-- Weather by [Open-Meteo](https://open-meteo.com), sky rendered with [Atmosphere](https://github.com/takustaqu/atmosphere) (MIT)
-
-License texts for the MIT parts are in [`licenses/`](licenses).
-
-Not affiliated with imput or the Helium project.
-
-## License
-
-GPL-3.0, since the extension bundles Helium Prism.
+third-party components included in this repository retain their original licenses. see [`licenses`](licenses).
